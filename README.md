@@ -1,8 +1,7 @@
 <div align="center">
  <h1><b><img width="30" height="30" src="src/assets/melodyexcited.gif">
- <i>Oie, Bem Vindo(a) ao meu Perfil!</i>
+ <i>Olá, Bem Vindo(a) ao meu Perfil!</i>
   <img width="30" height="30" src="src/assets/melodyexcited.gif" ></b></h1>
-  <img src="src/assets/Catkiss.gif">
 
  ### <img height="20" src="src/assets/cat_yipee.gif"> <b>Estudando no Momento</b> <img height="20" src="src/assets/cat_yipee.gif">
  <img alt="Javascript" src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E"/>
