@@ -9,7 +9,7 @@
 
  ##
   
- ### <img height="20" <b>Linguagens e Ferramentas que mais uso</b>  <img height="20" 
+ ###  <b>Linguagens e Ferramentas que mais uso</b>
  <img height="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=eduardastef&layout=compact&langs_count=7&theme=tokyonight&hide_title=true"/>
  </br></br>
  <img src="https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white" target="_blank">
